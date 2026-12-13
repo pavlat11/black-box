@@ -33,7 +33,7 @@ return [
     // že ve správě ještě nic uloženo není.
     'products' => [
         'standard' => ['name' => 'Dárkový poukaz Black Box – Standard',  'detail' => 'Privátní blok 2 hodiny pro pár',                      'price' => 1990],
-        'gold'     => ['name' => 'Dárkový poukaz Black Box – Gold Time', 'detail' => 'Pátek nebo sobota 22–24 h, celá budova jen pro vás', 'price' => 2490],
+        'gold'     => ['name' => 'Dárkový poukaz Black Box – Gold Time', 'detail' => 'Pátek nebo sobota 22–24 h, exkluzivní čas jen pro vás', 'price' => 2490],
     ],
 
     // ===== E-maily ===========================================================

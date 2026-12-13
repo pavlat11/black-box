@@ -618,7 +618,7 @@ let ok=false;try{const c=document.createElement('canvas');ok=!!(c.getContext('we
 if(!ok)return;
 const T=THREE,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const film=document.createElement('div');film.className='gt-film';
-film.innerHTML='<canvas></canvas><div class="vig"></div><div class="lb t"></div><div class="lb b"></div><div class="sub" aria-hidden="true"></div><div class="gclk" aria-hidden="true"><b>21:59</b><i>:40</i><span>PÁ</span></div><div class="gend"><small>Gold Time · Pá–So 22:00 – 24:00</small><b>Celá budova.<br><em>Jen pro Vás dva.</em></b><div class="gbtns"><a class="gu-btn gcall" href="tel:+420737222266">Zamluvit Gold Time <span aria-hidden="true">→</span></a><button type="button" class="grep" aria-label="Přehrát znovu">↻<span class="gr-t"> Přehrát znovu</span></button></div></div><div class="fade"></div>';
+film.innerHTML='<canvas></canvas><div class="vig"></div><div class="lb t"></div><div class="lb b"></div><div class="sub" aria-hidden="true"></div><div class="gclk" aria-hidden="true"><b>21:59</b><i>:40</i><span>PÁ</span></div><div class="gend"><small>Gold Time · Pá–So 22:00 – 24:00</small><b>Exkluzivní čas.<br><em>Jen pro Vás dva.</em></b><div class="gbtns"><a class="gu-btn gcall" href="tel:+420737222266">Zamluvit Gold Time <span aria-hidden="true">→</span></a><button type="button" class="grep" aria-label="Přehrát znovu">↻<span class="gr-t"> Přehrát znovu</span></button></div></div><div class="fade"></div>';
 const camWrap=box.querySelector('.gt-cam');camWrap.style.display='none';box.insertBefore(film,camWrap);box.classList.add('is3d');
 const cv=film.querySelector('canvas'),sub=film.querySelector('.sub'),clk=film.querySelector('.gclk'),ckH=clk.querySelector('b'),ckS=clk.querySelector('i');let lastSec=-1;
 const MOB=matchMedia('(max-width:760px), (pointer:coarse)').matches;
@@ -947,7 +947,7 @@ const focus=new T.Vector3(0,FL+1.0,BK+.6);
 const path=new T.CatmullRomCurve3([new T.Vector3(9.2,6.4,15.5),new T.Vector3(4,FL+2.9,7),new T.Vector3(.6,FL+1.9,RCZ+6.2),new T.Vector3(bedX,FL+1.62,FR-.25)]);
 const endT=new T.Vector3(0,4.6,-5.5),look=new T.Vector3(),orbC=new T.Vector3(0,0,-D/2);
 const DUR=13.6,TA=4.6,TC=7.6,TB=6.4,TE=19.8,TR=5.2,TA2=TC+TB,lookW=new T.Vector3(0,FL+1.35,BK),ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
-const subs=[[.6,'Pátek večer. V budově je ještě živo.'],[4.6,'22:00. Budova se zamyká.'],[6.3,'Nikdo jiný už tu není.'],[11.6,'Jen Vy dva. Do půlnoci.'],[TE+.6,'Celá budova je jen Vaše.']];
+const subs=[[.6,'Pátek večer. Svět kolem ještě žije.'],[4.6,'22:00. Začíná Váš exkluzivní čas.'],[6.3,'Svět kolem utichá.'],[11.6,'Jen Vy dva. Do půlnoci.'],[TE+.6,'Exkluzivní čas je jen Váš.']];
 let t0=0,run=false,vis=false,raf=0,curSub=-1,RMp=false;
 const wash=document.getElementById('goldWash'),pv=new T.Vector3(),pu=new T.Vector3();
 window.bb3dGold=true;

@@ -1233,7 +1233,7 @@ function bb_voucher_draw(BBInvoicePdf $pdf, array $cfg, array $o, float $ox, flo
     /* výčet vybavení */
     if ($big) {
         $feat = $gold
-            ? ['Celá budova jen pro Vás · Pátek a sobota 22:00 – 24:00', 'Masážní vířivá vana • Královská postel • Hvězdné nebe']
+            ? ['Exkluzivní čas jen pro Vás · Pátek a sobota 22:00 – 24:00', 'Masážní vířivá vana • Královská postel • Hvězdné nebe']
             : ['Masážní vířivá vana • Královská postel • Hvězdné nebe', '• Špičkový audio systém'];
         $fs = 4.0 * $k;
         foreach ($feat as $t) $fs = min($fs, $fit('Manrope', '', 4.0 * $k, $t, $mw));
