@@ -11,3 +11,6 @@
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
+
+# Vlastní chybová stránka (404)
+ErrorDocument 404 /404.html
